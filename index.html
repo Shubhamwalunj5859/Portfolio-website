@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shubham Walunj | Aspiring Cloud Engineer</title>
+<meta name="description" content="Portfolio of Shubham Walunj, Computer Engineering student and aspiring cloud engineer from Karjat, Ahilyanagar.">
+<style>
+/* ===== Theme ===== */
+:root{--bg:#0d1526;--card:#15203a;--text:#e8eefc;--muted:#9fb0d0;--line:#27365a;--accent:#5cc8ff;--warm:#ffc766;color-scheme:dark}
+:root.light{--bg:#f5f8fd;--card:#fff;--text:#14213d;--muted:#4c5d7c;--line:#d8e1f0;--accent:#0369a1;--warm:#9a5b00;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.65 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-wrap:anywhere}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
+.wrap{width:min(1040px,100% - 40px);margin:auto}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:12px}
+.logo{font-weight:700;color:var(--text);text-decoration:none}
+#menu{display:flex;gap:18px;list-style:none}
+#menu a{color:var(--muted);text-decoration:none;font-size:.92rem}
+#menu a.active{color:var(--accent)}
+.icon{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;width:40px;height:38px;cursor:pointer;font-size:1.1rem}
+#burger{display:none}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.05;letter-spacing:-.02em}
+h2{font-size:1.8rem;margin-bottom:24px}
+h3{font-size:1.15rem;margin-bottom:6px}
+.muted{color:var(--muted)}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center;min-height:80vh}
+.role{font-size:1.3rem;color:var(--warm);margin:12px 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);background:none;color:var(--accent);font:inherit;text-decoration:none;cursor:pointer;transition:.2s}
+.btn.main{background:var(--accent);color:var(--bg);font-weight:600}
+.btn:hover{transform:translateY(-2px)}
+/* Photo: square frame with initials shown if photo.jpg is missing */
+.photo{position:relative;width:min(300px,100%);aspect-ratio:1;margin:auto;border-radius:50% 50% 12px 50%;overflow:hidden;background:linear-gradient(145deg,#1d4e89,#5cc8ff);display:grid;place-items:center;color:#fff;font-size:4rem;font-weight:700}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;transition:.2s}
+.card:hover{border-color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:14px 0}
+.tags li{border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:.85rem}
+.timeline{border-left:3px solid var(--accent);padding-left:22px}
+.status{color:var(--warm);font-weight:600}
+ul.list{padding-left:20px}
+footer{padding:32px 0;text-align:center}
+#top{position:fixed;right:18px;bottom:18px;background:var(--card);display:none}
+#toast{position:fixed;left:50%;bottom:72px;transform:translateX(-50%);background:var(--text);color:var(--bg);padding:10px 16px;border-radius:8px;width:max-content;max-width:90%;display:none;z-index:9}
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.js .reveal.show{opacity:1;transform:none}
+@media(max-width:820px){
+ #burger{display:block}
+ #menu{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;background:var(--card);padding:18px 24px;border-bottom:1px solid var(--line)}
+ #menu.open{display:flex}
+ .hero{grid-template-columns:1fr;padding:40px 0}
+ .photo{order:-1;width:200px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <nav class="wrap" aria-label="Main">
+  <a class="logo" href="#home">Shubham Walunj</a>
+  <ul id="menu">
+   <li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#journey">Journey</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+  <div>
+   <button class="icon" id="theme" aria-label="Switch dark or light mode">◐</button>
+   <button class="icon" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+  </div>
+ </nav>
+</header>
+
+<main class="wrap">
+<section id="home" class="hero">
+ <div>
+  <h1>Shubham Walunj</h1>
+  <p class="role">Aspiring Cloud Engineer</p>
+  <p class="muted">Third-year Computer Engineering student learning to build, deploy and monitor applications in the cloud.</p>
+  <div class="btns">
+   <a class="btn main" href="#projects">View projects</a>
+   <button class="btn" data-link="resume">Download resume</button>
+   <button class="btn" data-link="github">GitHub</button>
+   <button class="btn" data-link="linkedin">LinkedIn</button>
+  </div>
+ </div>
+ <!-- PHOTO: put your picture next to this file and name it photo.jpg -->
+ <div class="photo"><span aria-hidden="true">SW</span><img src="Shubham photo.jpeg" alt="Shubham Walunj" onerror="this.remove()"></div>
+</section>
+
+<section id="about" class="reveal">
+ <h2>About me</h2>
+ <p>I am a Computer Engineering student from Karjat, Ahilyanagar, with an interest in cloud computing, software development and DevOps. I like learning by doing: setting up servers, writing code and troubleshooting until it works. I am working toward a career as a cloud engineer.</p>
+</section>
+
+<section id="education" class="reveal">
+ <h2>Education</h2>
+ <div class="card">
+  <h3>Bachelor of Engineering, Computer Engineering</h3>
+  <p>Parikrama College of Engineering, Kashti</p>
+  <p class="muted">Third year, semester 6</p>
+  <!-- Add CGPA here if you want to show it -->
+ </div>
+</section>
+
+<section id="experience" class="reveal">
+ <h2>Experience</h2>
+ <div class="timeline">
+  <h3>Cloud Application Developer Internship</h3>
+  <p>MIDC Skill Development Centre (SDC), Pune<br>Eduspark International Pvt. Ltd.</p>
+  <p class="status">December 2026 – January 2027 (ongoing)</p>
+  <ul class="list">
+   <li>Learning through instructor-led demonstrations and hands-on practicals.</li>
+   <li>Practising implementation and troubleshooting in cloud, application development and DevOps.</li>
+   <li>Taking part in team-based project development.</li>
+  </ul>
+ </div>
+</section>
+
+<section id="skills" class="reveal">
+ <h2>Technical skills</h2>
+ <p class="muted" style="margin-bottom:18px">Technologies I have studied or am practising.</p>
+ <div class="grid">
+  <div class="card"><h3>Frontend</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+  <div class="card"><h3>Backend</h3><ul class="tags"><li>Node.js</li><li>Express.js</li><li>REST APIs</li></ul></div>
+  <div class="card"><h3>Database</h3><ul class="tags"><li>MySQL</li></ul></div>
+  <div class="card"><h3>Cloud</h3><ul class="tags"><li>AWS EC2</li><li>S3</li><li>IAM</li><li>VPC</li><li>RDS</li></ul></div>
+  <div class="card"><h3>DevOps</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>Docker</li><li>Jenkins</li><li>Terraform</li><li>Ansible</li><li>Kubernetes basics</li></ul></div>
+  <div class="card"><h3>Systems and tools</h3><ul class="tags"><li>Linux</li><li>Windows</li><li>VS Code</li></ul></div>
+ </div>
+</section>
+
+<section id="projects" class="reveal">
+ <h2>Projects</h2>
+ <div class="grid">
+  <article class="card">
+   <h3>InternTrack Cloud</h3>
+   <p class="status">Internship capstone, not yet completed</p>
+   <p>Cloud-based internship and placement management system to simplify opportunity listings, student applications and placement coordination.</p>
+   <p class="muted"><b>Planned features:</b> student login and profiles, internship listings, applications and status tracking, resume uploads, admin dashboard.</p>
+   <p class="muted"><b>Proposed stack:</b></p>
+   <ul class="tags"><li>HTML/CSS/JS or React</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>JWT</li><li>bcrypt</li><li>AWS EC2, RDS, S3</li><li>Docker</li><li>Jenkins</li><li>Terraform</li><li>CloudWatch</li><li>Prometheus</li><li>Grafana</li></ul>
+   <p><b>My contribution:</b> [Add what you have actually built]</p>
+   <div class="btns"><button class="btn" data-link="p3code">GitHub code</button><button class="btn" data-link="p3demo">Live demo</button></div>
+  </article>
+  
+ </div>
+</section>
+
+<section id="certificates" class="reveal">
+ <h2>Certifications and achievements</h2>
+ <div class="card muted">No certificates or achievements listed yet. New ones will appear here.</div>
+</section>
+
+<section id="journey" class="reveal">
+ <h2>Learning journey</h2>
+ <p class="muted" style="margin-bottom:18px">What my internship covers, learned through demonstrations and practice.</p>
+ <div class="grid">
+  <div class="card"><h3>Foundations</h3><p>IaaS, PaaS, SaaS, deployment models, Linux commands and server management.</p></div>
+  <div class="card"><h3>Application development</h3><p>Responsive frontends, Node.js and Express APIs, MySQL design and connectivity, Git collaboration.</p></div>
+  <div class="card"><h3>AWS</h3><p>EC2, S3, IAM, VPC, RDS and CloudWatch.</p></div>
+  <div class="card"><h3>DevOps</h3><p>Dockerfiles and Compose, Jenkins CI/CD basics, Terraform, Ansible, Kubernetes and Grafana.</p></div>
+ </div>
+</section>
+
+<section id="contact" class="reveal">
+ <h2>Contact me</h2>
+ <p>I am open to internships and entry-level opportunities in cloud and DevOps. Let’s talk.</p>
+ <p><a href="mailto:shubhamwalunj5859@gmail.com">shubhamwalunj5859@gmail.com</a><br><a href="tel:+918010965859">+91 80109 65859</a><br>Karjat, Ahilyanagar, Maharashtra</p>
+<a class="btn main"
+href="https://mail.google.com/mail/?view=cm&fs=1&to=shubhamwalunj5859@gmail.com&su=Opportunity%20for%20Shubham"
+target="_blank"
+rel="noopener">
+Email me
+</a>
+<button class="btn" data-link="linkedin">LinkedIn</button><button class="btn" data-link="github">GitHub</button></div>
+</section>
+</main>
+
+<footer class="wrap muted">
+ <p>© <span id="year">2026</span> Shubham Walunj</p>
+ <p><button class="btn" data-link="github">GitHub</button> <button class="btn" data-link="linkedin">LinkedIn</button></p>
+</footer>
+<button class="icon" id="top" aria-label="Back to top">↑</button>
+<div id="toast" role="status"></div>
+
+<script>
+/* ===== EDIT YOUR LINKS HERE (paste between the quotes) ===== */
+const LINKS = {
+  resume: "https://drive.google.com/file/d/1wtytiQLPm8Q7FCdCOyAPdVxorWChonH1/view?usp=drivesdk",   // e.g. "resume.pdf" (keep the file next to index.html)
+  github: "https://github.com/Shubhamwalunj5859", linkedin: "https://www.linkedin.com/in/shubham-walunj-124bb8456/", 
+  p1code: "", p1demo: "", p2code: "", p2demo: "", p3code: "", p3demo: ""
+};
+const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+let timer;
+function toast(msg){
+  $("#toast").textContent = msg; $("#toast").style.display = "block";
+  clearTimeout(timer); timer = setTimeout(() => $("#toast").style.display = "none", 2500);
+}
+$$("[data-link]").forEach(b => b.addEventListener("click", () => {
+  const key = b.dataset.link, url = LINKS[key];
+  if (!url) return toast("This link has not been added yet.");
+  const a = document.createElement("a");
+  a.href = url;
+  if (key === "resume") a.download = ""; else { a.target = "_blank"; a.rel = "noopener"; }
+  document.body.appendChild(a); a.click(); a.remove();
+}));
+
+/* Mobile menu */
+function setMenu(open){
+  $("#menu").classList.toggle("open", open);
+  $("#burger").setAttribute("aria-expanded", open);
+}
+$("#burger").onclick = () => setMenu(!$("#menu").classList.contains("open"));
+$$("#menu a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+
+/* Theme (remembered if the browser allows) */
+try { if (localStorage.getItem("theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}
+$("#theme").onclick = () => {
+  const light = document.documentElement.classList.toggle("light");
+  try { localStorage.setItem("theme", light ? "light" : "dark"); } catch (e) {}
+};
+
+/* Scroll reveal */
+if ("IntersectionObserver" in window) {
+  document.documentElement.classList.add("js");
+  const io = new IntersectionObserver(list => list.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("show"); io.unobserve(e.target); }
+  }), { threshold: 0.05 });
+  $$(".reveal").forEach(s => io.observe(s));
+}
+
+/* Active nav link and back-to-top */
+function onScroll(){
+  let current = "home";
+  $$("main section").forEach(s => { if (s.getBoundingClientRect().top < 140) current = s.id; });
+  if (innerHeight + scrollY >= document.body.scrollHeight - 5) current = "contact";
+  $$("#menu a").forEach(a => a.classList.toggle("active", a.hash === "#" + current));
+  $("#top").style.display = scrollY > 500 ? "block" : "none";
+}
+addEventListener("scroll", onScroll, { passive: true }); onScroll();
+$("#top").onclick = () => scrollTo({ top: 0, behavior: "smooth" });
+$("#year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
